@@ -1,0 +1,39 @@
+ok   - unit: basic dedupe
+ok   - unit(ref): basic dedupe
+ok   - unit: no trailing newline in input
+ok   - unit(ref): no trailing newline in input
+ok   - unit: order kept, first occurrence wins
+ok   - unit(ref): order kept, first occurrence wins
+ok   - unit: header repeated as data row is kept
+ok   - unit(ref): header repeated as data row is kept
+ok   - unit: trailing empty line ignored
+ok   - unit(ref): trailing empty line ignored
+ok   - unit: two trailing empties: only one ignored, other is a data row
+ok   - unit(ref): two trailing empties: only one ignored, other is a data row
+ok   - unit: middle empty lines dedupe as rows
+ok   - unit(ref): middle empty lines dedupe as rows
+ok   - unit: empty input
+ok   - unit(ref): empty input
+ok   - unit: header only, no newline
+ok   - unit(ref): header only, no newline
+ok   - unit: header only, with newline
+ok   - unit(ref): header only, with newline
+ok   - unit: single empty line file
+ok   - unit(ref): single empty line file
+ok   - unit: quotes and commas are plain bytes
+ok   - unit(ref): quotes and commas are plain bytes
+ok   - unit: rows differing only by spaces are distinct
+ok   - unit(ref): rows differing only by spaces are distinct
+ok   - unit: all rows identical
+ok   - unit(ref): all rows identical
+ok   - property test: 30 generated files match reference
+ok   - edge: multi-file a
+ok   - edge: empty file
+ok   - edge: CRLF preserved
+ok   - edge: non-.in ignored
+ok   - main.ts unit
+ok   - main.ts file mode
+ok   - perf output matches reference
+perf: 300k rows (3.2 MiB) processed in 541 ms including node startup
+
+ALL TESTS PASSED
